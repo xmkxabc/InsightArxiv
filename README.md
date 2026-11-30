@@ -117,20 +117,20 @@ This project is open-sourced under the [MIT License](LICENSE).
 
 ---
 
-## **Latest Bulletin: 2026-11-27**
+## **Latest Bulletin: 2026-11-30**
 
-> [**Read the full report for 2026-11-27...**](./data/2026-11-27.md)
+> [**Read the full report for 2026-11-30...**](./data/2026-11-30.md)
 
 ---
 
 ### **Past 7 Days**
 
+- [2026-11-27](./data/2026-11-27.md)
 - [2026-11-25](./data/2026-11-25.md)
 - [2026-11-24](./data/2026-11-24.md)
 - [2026-11-23](./data/2026-11-23.md)
 - [2026-11-20](./data/2026-11-20.md)
 - [2026-11-19](./data/2026-11-19.md)
-- [2026-11-18](./data/2026-11-18.md)
 
 
 ---
@@ -146,7 +146,7 @@ This project is open-sourced under the [MIT License](LICENSE).
 | [9](./data/2026-11-09.md) | [10](./data/2026-11-10.md) | [11](./data/2026-11-11.md) | [12](./data/2026-11-12.md) | [13](./data/2026-11-13.md) | 14 | 15 |
 | [16](./data/2026-11-16.md) | [17](./data/2026-11-17.md) | [18](./data/2026-11-18.md) | [19](./data/2026-11-19.md) | [20](./data/2026-11-20.md) | 21 | 22 |
 | [23](./data/2026-11-23.md) | [24](./data/2026-11-24.md) | [25](./data/2026-11-25.md) | 26 | [27](./data/2026-11-27.md) | 28 | 29 |
-| 30 |   |   |   |   |   |   |
+| [30](./data/2026-11-30.md) |   |   |   |   |   |   |
 
 
 ---
