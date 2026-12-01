@@ -78,13 +78,13 @@
     {
       "key": "l",
       "filename": "search_index_l.json",
-      "wordCount": 166568,
+      "wordCount": 166569,
       "sizeMB": 48.74
     },
     {
       "key": "m",
       "filename": "search_index_m.json",
-      "wordCount": 163483,
+      "wordCount": 163484,
       "sizeMB": 41.14
     },
     {
@@ -168,66 +168,66 @@
     {
       "key": "zh_0",
       "filename": "search_index_zh_0.json",
-      "wordCount": 78509,
-      "sizeMB": 82.93
+      "wordCount": 79315,
+      "sizeMB": 78.3
     },
     {
       "key": "zh_1",
       "filename": "search_index_zh_1.json",
-      "wordCount": 79347,
-      "sizeMB": 76.93
+      "wordCount": 79916,
+      "sizeMB": 82.36
     },
     {
       "key": "zh_2",
       "filename": "search_index_zh_2.json",
-      "wordCount": 79185,
-      "sizeMB": 80.26
+      "wordCount": 79486,
+      "sizeMB": 89.28
     },
     {
       "key": "zh_3",
       "filename": "search_index_zh_3.json",
-      "wordCount": 79173,
-      "sizeMB": 84.79
+      "wordCount": 79255,
+      "sizeMB": 81.88
     },
     {
       "key": "zh_4",
       "filename": "search_index_zh_4.json",
-      "wordCount": 79279,
-      "sizeMB": 82.89
+      "wordCount": 79397,
+      "sizeMB": 79.66
     },
     {
       "key": "zh_5",
       "filename": "search_index_zh_5.json",
-      "wordCount": 79590,
-      "sizeMB": 80.9
+      "wordCount": 79240,
+      "sizeMB": 89.1
     },
     {
       "key": "zh_6",
       "filename": "search_index_zh_6.json",
-      "wordCount": 79529,
-      "sizeMB": 78.3
+      "wordCount": 79251,
+      "sizeMB": 81.85
     },
     {
       "key": "zh_7",
       "filename": "search_index_zh_7.json",
-      "wordCount": 79690,
-      "sizeMB": 84.1
+      "wordCount": 79589,
+      "sizeMB": 81.56
     },
     {
       "key": "zh_8",
       "filename": "search_index_zh_8.json",
-      "wordCount": 79370,
-      "sizeMB": 80.84
+      "wordCount": 78567,
+      "sizeMB": 72.63
     },
     {
       "key": "zh_9",
       "filename": "search_index_zh_9.json",
-      "wordCount": 79636,
-      "sizeMB": 86.4
+      "wordCount": 79292,
+      "sizeMB": 81.72
     }
   ],
-  "totalWords": 4276339,
+  "totalWords": 4276341,
   "totalChunks": 37,
   "totalSizeMB": 1759.7,
-  "generatedAt": "2026-11-30T09:44:35.118235"
+  "generatedAt": "2026-12-01T09:31:12.400022"
 }
