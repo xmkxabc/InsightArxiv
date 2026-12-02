@@ -1,5 +1,6 @@
 {
   "availableMonths": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
@@ -22,6 +23,6 @@
     "2025-04",
     "2025-03"
   ],
-  "totalPaperCount": 321642,
-  "lastUpdated": "2026-12-01"
+  "totalPaperCount": 323118,
+  "lastUpdated": "2026-12-02"
 }
