@@ -6,228 +6,228 @@
     {
       "key": "0",
       "filename": "search_index_0.json",
-      "wordCount": 57215,
-      "sizeMB": 10.2
+      "wordCount": 57431,
+      "sizeMB": 10.25
     },
     {
       "key": "a",
       "filename": "search_index_a.json",
-      "wordCount": 281840,
-      "sizeMB": 78.23
+      "wordCount": 282653,
+      "sizeMB": 78.49
     },
     {
       "key": "b",
       "filename": "search_index_b.json",
-      "wordCount": 98424,
-      "sizeMB": 25.69
+      "wordCount": 98790,
+      "sizeMB": 25.79
     },
     {
       "key": "c",
       "filename": "search_index_c.json",
-      "wordCount": 328550,
-      "sizeMB": 85.78
+      "wordCount": 329571,
+      "sizeMB": 86.08
     },
     {
       "key": "d",
       "filename": "search_index_d.json",
-      "wordCount": 212557,
-      "sizeMB": 56.45
+      "wordCount": 213169,
+      "sizeMB": 56.63
     },
     {
       "key": "e",
       "filename": "search_index_e.json",
-      "wordCount": 225160,
-      "sizeMB": 67.14
+      "wordCount": 225848,
+      "sizeMB": 67.39
     },
     {
       "key": "f",
       "filename": "search_index_f.json",
-      "wordCount": 155469,
-      "sizeMB": 44.25
+      "wordCount": 155969,
+      "sizeMB": 44.42
     },
     {
       "key": "g",
       "filename": "search_index_g.json",
-      "wordCount": 103938,
-      "sizeMB": 27.17
+      "wordCount": 104248,
+      "sizeMB": 27.26
     },
     {
       "key": "h",
       "filename": "search_index_h.json",
-      "wordCount": 68857,
-      "sizeMB": 20.65
+      "wordCount": 69085,
+      "sizeMB": 20.72
     },
     {
       "key": "i",
       "filename": "search_index_i.json",
-      "wordCount": 196636,
-      "sizeMB": 53.22
+      "wordCount": 197175,
+      "sizeMB": 53.38
     },
     {
       "key": "j",
       "filename": "search_index_j.json",
-      "wordCount": 9087,
-      "sizeMB": 2.02
+      "wordCount": 9133,
+      "sizeMB": 2.03
     },
     {
       "key": "k",
       "filename": "search_index_k.json",
-      "wordCount": 19860,
-      "sizeMB": 4.89
+      "wordCount": 19920,
+      "sizeMB": 4.9
     },
     {
       "key": "l",
       "filename": "search_index_l.json",
-      "wordCount": 169847,
-      "sizeMB": 49.77
+      "wordCount": 170331,
+      "sizeMB": 49.92
     },
     {
       "key": "m",
       "filename": "search_index_m.json",
-      "wordCount": 166859,
-      "sizeMB": 42.07
+      "wordCount": 167403,
+      "sizeMB": 42.21
     },
     {
       "key": "n",
       "filename": "search_index_n.json",
-      "wordCount": 64067,
-      "sizeMB": 17.13
+      "wordCount": 64274,
+      "sizeMB": 17.19
     },
     {
       "key": "o",
       "filename": "search_index_o.json",
-      "wordCount": 94020,
-      "sizeMB": 26.01
+      "wordCount": 94339,
+      "sizeMB": 26.1
     },
     {
       "key": "p",
       "filename": "search_index_p.json",
-      "wordCount": 264148,
-      "sizeMB": 73.09
+      "wordCount": 264997,
+      "sizeMB": 73.34
     },
     {
       "key": "q",
       "filename": "search_index_q.json",
-      "wordCount": 23430,
-      "sizeMB": 6.07
+      "wordCount": 23512,
+      "sizeMB": 6.09
     },
     {
       "key": "r",
       "filename": "search_index_r.json",
-      "wordCount": 239640,
-      "sizeMB": 63.75
+      "wordCount": 240492,
+      "sizeMB": 63.98
     },
     {
       "key": "s",
       "filename": "search_index_s.json",
-      "wordCount": 367807,
-      "sizeMB": 98.78
+      "wordCount": 368971,
+      "sizeMB": 99.12
     },
     {
       "key": "t",
       "filename": "search_index_t.json",
-      "wordCount": 188652,
-      "sizeMB": 51.41
+      "wordCount": 189228,
+      "sizeMB": 51.59
     },
     {
       "key": "u",
       "filename": "search_index_u.json",
-      "wordCount": 51249,
-      "sizeMB": 12.77
+      "wordCount": 51410,
+      "sizeMB": 12.81
     },
     {
       "key": "v",
       "filename": "search_index_v.json",
-      "wordCount": 74946,
-      "sizeMB": 18.56
+      "wordCount": 75169,
+      "sizeMB": 18.62
     },
     {
       "key": "w",
       "filename": "search_index_w.json",
-      "wordCount": 81087,
-      "sizeMB": 24.83
+      "wordCount": 81412,
+      "sizeMB": 24.93
     },
     {
       "key": "x",
       "filename": "search_index_x.json",
-      "wordCount": 2033,
+      "wordCount": 2038,
       "sizeMB": 0.25
     },
     {
       "key": "y",
       "filename": "search_index_y.json",
-      "wordCount": 9034,
-      "sizeMB": 2.53
+      "wordCount": 9065,
+      "sizeMB": 2.54
     },
     {
       "key": "z",
       "filename": "search_index_z.json",
-      "wordCount": 3427,
-      "sizeMB": 0.9
+      "wordCount": 3445,
+      "sizeMB": 0.91
     },
     {
       "key": "zh_0",
       "filename": "search_index_zh_0.json",
-      "wordCount": 80061,
-      "sizeMB": 86.58
+      "wordCount": 79740,
+      "sizeMB": 78.35
     },
     {
       "key": "zh_1",
       "filename": "search_index_zh_1.json",
-      "wordCount": 79898,
-      "sizeMB": 82.33
+      "wordCount": 79062,
+      "sizeMB": 75.09
     },
     {
       "key": "zh_2",
       "filename": "search_index_zh_2.json",
-      "wordCount": 79649,
-      "sizeMB": 89.37
+      "wordCount": 80083,
+      "sizeMB": 82.83
     },
     {
       "key": "zh_3",
       "filename": "search_index_zh_3.json",
-      "wordCount": 79389,
-      "sizeMB": 81.96
+      "wordCount": 80274,
+      "sizeMB": 83.17
     },
     {
       "key": "zh_4",
       "filename": "search_index_zh_4.json",
-      "wordCount": 79816,
-      "sizeMB": 73.26
+      "wordCount": 80050,
+      "sizeMB": 91.53
     },
     {
       "key": "zh_5",
       "filename": "search_index_zh_5.json",
-      "wordCount": 79686,
-      "sizeMB": 87.86
+      "wordCount": 79774,
+      "sizeMB": 87.25
     },
     {
       "key": "zh_6",
       "filename": "search_index_zh_6.json",
-      "wordCount": 79761,
-      "sizeMB": 86.41
+      "wordCount": 79483,
+      "sizeMB": 82.16
     },
     {
       "key": "zh_7",
       "filename": "search_index_zh_7.json",
-      "wordCount": 80148,
-      "sizeMB": 74.6
+      "wordCount": 79915,
+      "sizeMB": 79.83
     },
     {
       "key": "zh_8",
       "filename": "search_index_zh_8.json",
-      "wordCount": 79496,
-      "sizeMB": 79.51
+      "wordCount": 79969,
+      "sizeMB": 87.16
     },
     {
       "key": "zh_9",
       "filename": "search_index_zh_9.json",
-      "wordCount": 79823,
-      "sizeMB": 81.34
+      "wordCount": 79675,
+      "sizeMB": 76.16
     }
   ],
-  "totalWords": 4355566,
+  "totalWords": 4367103,
   "totalChunks": 37,
-  "totalSizeMB": 1786.83,
-  "generatedAt": "2026-12-11T09:10:55.683553"
+  "totalSizeMB": 1790.45,
+  "generatedAt": "2026-12-14T09:25:50.033932"
 }
